@@ -19,6 +19,7 @@ body {
 
 .bg-highlight {
   background-color: rgba(238, 153, 51, 1);
+  opacity: .5;
 }
 
 .bd-placeholder-img {
