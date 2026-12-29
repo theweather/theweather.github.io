@@ -92,7 +92,6 @@ aside,
 article,
 footer {
   background: #0F0F0F;
-  opacity: 0.1;
   color: white;
   display: flex;
   border: 5px solid black;
@@ -104,6 +103,7 @@ article {
   grid-column: 2 / 3;
   font-size: 1rem;
   margin: 5px;
+  opacity: 0.1;
 }
 
 aside {
