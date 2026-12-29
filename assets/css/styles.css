@@ -91,7 +91,8 @@ header,
 aside,
 article,
 footer {
-  background: rgba(242, 238, 12, 0.1);
+  background: #0F0F0F;
+  opacity: 0.1;
   color: white;
   display: flex;
   border: 5px solid black;
