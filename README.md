@@ -1,2 +1,2 @@
 # portfolio
-The Professional Portfolio of Shawna Jacques
+The Professional Portfolio of Shawna "SK" Jacques
