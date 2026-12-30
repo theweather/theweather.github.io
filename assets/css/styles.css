@@ -1,13 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,300&display=swap');
 @font-face {
   font-family: 'OpenDyslexic';
-  src: url('/fonts/OpenDyslexic-Regular.woff2') format('woff2');
-  font-weight: 400;
+  src: url('../fonts/opendyslexic-regular-webfont.woff2') format('woff2');
+  font-weigh: 400;
   font-style: normal;
 }
 
 .navbar {
   margin-bottom: 20px;   /* For nav bar purposes.  */
+  font-size: 1.5rem;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-style: bold;
 }
 
 body {
@@ -115,6 +121,7 @@ aside {
   grid-column: 1, 3;
   grid-row: span 2;
   padding: 10px;
+  opacity: 0;
 }
 
 /* Box around video  */
