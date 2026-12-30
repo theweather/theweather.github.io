@@ -14,6 +14,7 @@
 .navbar-brand {
   font-size: 1.5rem;
   font-style: bold;
+  margin-bottom: 20px;
 }
 
 body {
@@ -103,17 +104,17 @@ header,
 aside,
 article,
 footer {
-  background: #4A4A4A;
+  background: #2A2A2A;
   color: white;
   display: flex;
-  border: 5px solid black;
+  border: 5px solid #4A4A4Af;
   margin: 5px;
 }
 
 article {
   padding: 30px;
   grid-column: 2 / 3;
-  font-size: 1rem;
+  font-size: clamp(1rem, 0.9rem + 0.5vw, 1.25rem);
   margin: 5px;
 }
 
@@ -122,6 +123,10 @@ aside {
   grid-row: span 2;
   padding: 10px;
   opacity: 0;
+}
+
+footer {
+  align-items: center;
 }
 
 /* Box around video  */
