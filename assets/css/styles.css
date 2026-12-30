@@ -1,4 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,300&display=swap');
+@font-face {
+  font-family: 'OpenDyslexic';
+  src: url('/fonts/OpenDyslexic-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
 
 .navbar {
   margin-bottom: 20px;   /* For nav bar purposes.  */
@@ -14,7 +20,7 @@ body {
   -o-background-size: cover;
   background-size: cover;
   padding: 5px;
-  font-family: 'Spectral', serif;
+  font-family: 'OpenDyslexic', sans-serif;
 }
 
 .bg-highlight {
@@ -91,7 +97,7 @@ header,
 aside,
 article,
 footer {
-  background: #FF0000;
+  background: #4A4A4A;
   color: white;
   display: flex;
   border: 5px solid black;
