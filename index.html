@@ -15,6 +15,14 @@
 
   <!-- Custom styles for this site -->
   <link href="./assets/css/styles.css" rel="stylesheet">
+
+  <script>
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme) {
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   
@@ -45,6 +53,27 @@
                 </li>
                 <li class="nav-item">
                   <a class="nav-link active" href="accessibility.html">Accessibility</a>
+                <li class="nav-item">
+                  <a class="button active">
+                    <button id="theme-toggle">Switch Theme</button>
+                      <script>
+                        const toggleBtn = document.getElementById('theme-toggle');
+                        const htmlEl = document.documentElement;
+
+                        toggleBtn.addEventListener('click', () => {
+                          // Check if the user has a manual override, otherwise check their system setting
+                          const currentAttr = htmlEl.getAttribute('data-theme');
+                          const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                          
+                          const isCurrentlyDark = currentAttr === 'dark' || (!currentAttr && systemPrefersDark);
+                          const newTheme = isCurrentlyDark ? 'light' : 'dark';
+
+                          // Apply the new theme and save it
+                          htmlEl.setAttribute('data-theme', newTheme);
+                          localStorage.setItem('theme', newTheme);
+                        });
+                      </script>
+                    </script></a></li>
                 <!--<li class="nav-item dropdown">
                   <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Projects</a>
                   <ul class="dropdown-menu">

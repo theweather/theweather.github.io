@@ -14,8 +14,15 @@
 }
 
 /* Automatic: Dark Mode */
+:root[data-theme="dark"] {
+  --bg-color: #121212;
+  --text-color: #f0f0f0;
+  --accent-color: #66b2ff;
+}
+
+/* 3. System Preference: Dark Mode (only applies if user hasn't forced light mode) */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg-color: #121212;
     --text-color: #f0f0f0;
     --accent-color: #66b2ff;
@@ -39,6 +46,7 @@ body {
   background: url(../img/bg2.jpg) no-repeat center center fixed; 
   background-color: var(--bg-color);
   color: var(--text-color);
+  accent-color: var(--accent-color);
   transition: background-color 0.2s ease, color 0.2s ease;
   -webkit-background-size: cover;
   -moz-background-size: cover;
@@ -145,6 +153,10 @@ aside {
 
 footer {
   align-items: center;
+}
+
+a {
+  color: var(--accent-color);
 }
 
 /* Box around video  */
