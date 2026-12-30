@@ -6,6 +6,22 @@
   font-style: normal;
 }
 
+/* Default: Light Mode */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #1a1a1a;
+  --accent-color: #0066cc;
+}
+
+/* Automatic: Dark Mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #121212;
+    --text-color: #f0f0f0;
+    --accent-color: #66b2ff;
+  }
+}
+
 .navbar {
   margin-bottom: 20px;   /* For nav bar purposes.  */
   font-size: 1.5rem;
@@ -21,7 +37,9 @@ body {
   min-width: 610px;
   width: 100%;
   background: url(../img/bg2.jpg) no-repeat center center fixed; 
-  background-color: #323a45;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.2s ease, color 0.2s ease;
   -webkit-background-size: cover;
   -moz-background-size: cover;
   -o-background-size: cover;
@@ -104,8 +122,8 @@ header,
 aside,
 article,
 footer {
-  background: #2A2A2A;
-  color: white;
+  background-color: var(--bg-color);
+  color: var(--text-color);
   display: flex;
   border: 5px solid #4A4A4Af;
   margin: 5px;
