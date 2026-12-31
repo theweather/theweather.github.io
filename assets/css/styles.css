@@ -32,12 +32,19 @@
 .navbar {
   margin-bottom: 20px;   /* For nav bar purposes.  */
   font-size: 1.5rem;
+  color: var(--text-color);
+  accent-color: var(--accent-color);
+
 }
 
 .navbar-brand {
-  font-size: 1.5rem;
+  font-size: 2.5rem;
   font-style: bold;
   margin-bottom: 20px;
+  align-items: center;
+  text-align: center;
+  color: var(--text-color);
+  accent-color: var(--accent-color);
 }
 
 body {
@@ -155,9 +162,26 @@ footer {
   align-items: center;
 }
 
+/* Default & unvisited link */
 a {
-  color: var(--accent-color);
+  color: var(--text-color);
 }
+
+/* Already visited link */
+/*a:visited {
+  color: #551a8b;
+} */
+
+/* Keyboard focus & mouse hover */
+a:focus-visible,
+a:hover {
+  color: #004499;
+}
+
+/* Moment the link is clicked */
+a:active {
+  color: #cc0000;
+
 
 /* Box around video  */
 
